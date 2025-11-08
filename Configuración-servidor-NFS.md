@@ -72,6 +72,10 @@ mkdir /home/ubuntu/storage/uploads/ -p
 ```bash
 mkdir /home/ubuntu/storage/processed/ -p
 ```
+* se dan permisos al directorio
+```bash
+sudo chmod -R 777 /home/ubuntu/storage/
+```
 ### 4. Se modifica archivo fstab
 ```bash
 sudo nano /etc/fstab
